@@ -18,27 +18,51 @@ De letters in kleuren met laag contrast zijn moeilijk of misschien zelfs niet te
 ### Dit zijn de dingen die goed uit de test zijn gekomen:
 
 [aria-hidden="true"] is not present on the document <body>
+
 [role]s have all required [aria-*] attributes
+
 Elements with an ARIA [role] that require children to contain a specific [role] have all required children.
+
 [role]s are contained by their required parent element
+
 [role] values are valid
+
 [aria-*] attributes have valid values
+
 [aria-*] attributes are valid and not misspelled
+
 Buttons have an accessible name
+
 ARIA IDs are unique
+
 Image elements have [alt] attributes
+
 Form elements have associated labels
+
 [user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5.
+
 button, link, and menuitem elements have accessible names
+
 [aria-hidden="true"] elements do not contain focusable descendents
+
 The page contains a heading, skip link, or landmark region
+
 Document has a <title> element
+
 [id] attributes on active, focusable elements are unique
+
 <html> element has a [lang] attribute
+
 <html> element has a valid value for its [lang] attribute
+
 Links have a discernible name
+
 Lists contain only <li> elements and script supporting elements (<script> and <template>).
+
 List items (<li>) are contained within <ul> or <ol> parent elements
+
 No element has a [tabindex] value greater than 0
+
 [lang] attributes have a valid value
+
 Heading elements appear in a sequentially-descending order
