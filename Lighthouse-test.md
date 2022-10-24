@@ -7,9 +7,13 @@ Ik heb een lighthouse test gedaan op de website van 9292.nl en dit is de score:
 
 ### Dit zijn de problemen:
 
-[aria-*] attributes do not match their roles
+**[aria-*] attributes do not match their roles**
+Zoals ik het nu bergijp wordt bij het icoontje van storingen niet aangegeven wat dit icoontje inhoud voor mensen die een screenreader gebruiken.
 
-Background and foreground colors do not have a sufficient contrast ratio.
+**Background and foreground colors do not have a sufficient contrast ratio.**
+
+De letters in kleuren met laag contrast zijn moeilijk of misschien zelfs niet te lezen voor veel mensen.
+
 
 ### Dit zijn de dingen die goed uit de test zijn gekomen:
 
