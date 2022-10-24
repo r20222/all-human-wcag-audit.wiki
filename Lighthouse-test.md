@@ -8,61 +8,94 @@ Ik heb een lighthouse test gedaan op de website van 9292.nl en dit is de score:
 ### Dit zijn de problemen:
 
 **[aria-*] attributes do not match their roles**
-Zoals ik het nu bergijp wordt bij het icoontje van storingen niet aangegeven wat dit icoontje inhoud voor mensen die een screenreader gebruiken.
+
+Zoals ik het nu bergijp wordt bij het icoontje van storingen niet aangegeven wat dit icoontje inhoud voor mensen die een screenreader gebruiken. Ik heb dit nu ook met een screenreader uitgeprobeerd en die leest daar 32 (en allemaal tab list etc). Het gaat hier om storingen in het OV dus zou fijn zijn als dat er dan ook bij vermeld wordt ipv alleen 32.
 
 **Background and foreground colors do not have a sufficient contrast ratio.**
 
-De letters in kleuren met laag contrast zijn moeilijk of misschien zelfs niet te lezen voor veel mensen.
+De letters in kleuren met laag contrast zijn moeilijk of misschien zelfs niet te lezen voor veel mensen. Wel heb ik bovenin de website een klein icoontje gevonden waarmee je als je daar op drukt het contrast kan verhogen.
 
 
 ### Dit zijn de dingen die goed uit de test zijn gekomen:
 
-[aria-hidden="true"] is not present on the document <body>
+**[aria-hidden="true"] is not present on the document <body>**
 
-[role]s have all required [aria-*] attributes
+**[role]s have all required [aria-*] attributes**
 
-Elements with an ARIA [role] that require children to contain a specific [role] have all required children.
+**Elements with an ARIA [role] that require children to contain a specific [role] have all required children.**
 
-[role]s are contained by their required parent element
+**[role]s are contained by their required parent element**
 
-[role] values are valid
+**[role] values are valid**
 
-[aria-*] attributes have valid values
+**[aria-*] attributes have valid values**
 
-[aria-*] attributes are valid and not misspelled
+**[aria-*] attributes are valid and not misspelled**
 
-Buttons have an accessible name
+**Buttons have an accessible name**
 
-ARIA IDs are unique
+Ik begrijp hieruit dat de name attribute een duidelijke beschrijvende naam heeft die bij de button hoort.
 
-Image elements have [alt] attributes
+**ARIA IDs are unique**
 
-Form elements have associated labels
+Elke ID die een aria heeft is uniek en word alleen gebruikt voor die specifieke aria.
 
-[user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5.
+**Image elements have [alt] attributes**
 
-button, link, and menuitem elements have accessible names
+De img elementen hebben allemaal een alt attribute. Daar staat een beschrijving in voor de screen reader, of niet, dan slaat de screenreader die over.
 
-[aria-hidden="true"] elements do not contain focusable descendents
+**Form elements have associated labels**
 
-The page contains a heading, skip link, or landmark region
+De form elementen hebben allemaal een label die erbij hoort. Hier staat bijv. de opties die je kunt aandrukken. Bekijk de W3Schools voorbeeld over labels code hieronder: 
 
-Document has a <title> element
+```HTML
+<form action="/action_page.php">
+  <input type="radio" id="html" name="fav_language" value="HTML">
+  <label for="html">HTML</label><br>
+  <input type="radio" id="css" name="fav_language" value="CSS">
+  <label for="css">CSS</label><br>
+  <input type="radio" id="javascript" name="fav_language" value="JavaScript">
+  <label for="javascript">JavaScript</label><br><br>
+  <input type="submit" value="Submit">
+</form>
+```
 
-[id] attributes on active, focusable elements are unique
+**[user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5.**
 
-<html> element has a [lang] attribute
+**button, link, and menuitem elements have accessible names**
 
-<html> element has a valid value for its [lang] attribute
+De namen van deze elementen zijn toegankelijk voor screenreaders.
 
-Links have a discernible name
+**[aria-hidden="true"] elements do not contain focusable descendents**
 
-Lists contain only <li> elements and script supporting elements (<script> and <template>).
+**The page contains a heading, skip link, or landmark region**
 
-List items (<li>) are contained within <ul> or <ol> parent elements
+**Document has a <title> element**
 
-No element has a [tabindex] value greater than 0
+Doordat het document een title element heeft kan je die naam makkelijk bovenin de browser zien.
 
-[lang] attributes have a valid value
+**[id] attributes on active, focusable elements are unique**
 
-Heading elements appear in a sequentially-descending order
+**<html> element has a [lang] attribute**
+
+Hierdoor weet de browser in welke taal het geschreven is.
+
+**<html> element has a valid value for its [lang] attribute**
+
+De waarde van lang klopt dus met een echte taal, bijv. nl.
+
+**Links have a discernible name**
+
+**Lists contain only <li> elements and script supporting elements (<script> and <template>).**
+
+**List items (<li>) are contained within <ul> or <ol> parent elements**
+
+Dit is fijn, want dan weet de browser of er bulletpoints moeten komen of dat de list genummerd moet worden.
+
+**No element has a [tabindex] value greater than 0**
+
+**[lang] attributes have a valid value**
+
+Overal waar het lang element is toegevoegd heeft het een waardige waarde.
+
+**Heading elements appear in a sequentially-descending order**
