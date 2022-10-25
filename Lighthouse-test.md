@@ -20,6 +20,8 @@ De letters in kleuren met laag contrast zijn moeilijk of misschien zelfs niet te
 
 **[aria-hidden="true"] is not present on the document <body>**
 
+Dit betekent dat er geen onderdelen worden verborgen voor de screenreader.
+
 **[role]s have all required [aria-*] attributes**
 
 **Elements with an ARIA [role] that require children to contain a specific [role] have all required children.**
