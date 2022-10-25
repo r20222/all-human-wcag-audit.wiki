@@ -6,3 +6,5 @@ Bij 9292.nl kreeg ik geen andere cursur wanneer ik over menu hover, wel als ik o
 
 
 ## Headings and landmarks
+
+Het is belangrijk om goed gebruik te maken van headings (h1 t/m h6). Hierdoor kan een screenreader gemakkelijker de belangrijke elementen van de website herkennen. Probeer ook om goed gebruikt te maken van de HTML elementen zoals nav en main. Aan deze elementen kan namelijk al worden afgelezen wat het inhoud.
