@@ -6,5 +6,5 @@ Niet alles wat ik wat ik met tab kon focussen was klikbaar. Het was verwarrend b
 
 Het was heel frustrerend om bovenin bij de zoekbalk naar stations niet gewoon een station te kunnen invullen en op enter te kunnen drukken, je moet persé een van de suggesties aandrukken. Maar als je blind bent en je bent dit aan het invullen verteld de screenreader niet dat er suggesties worden gegeven. Vervolgens als je op enter drukt na het intypen hoor je bijv. amsterdam centraal deleted. Echt vervelend.
 
-De keyboard focus volgorde vind ik overeen met de visuele layout.
+De keyboard focus volgorde vind ik overeen komen met de visuele layout.
 
