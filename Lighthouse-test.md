@@ -9,11 +9,11 @@ Ik heb een lighthouse test gedaan op de website van 9292.nl en dit is de score:
 
 **[aria-*] attributes do not match their roles**
 
-Zoals ik het nu bergijp wordt bij het icoontje van storingen niet aangegeven wat dit icoontje inhoud voor mensen die een screenreader gebruiken. Ik heb dit nu ook met een screenreader uitgeprobeerd en die leest daar 32 (en allemaal tab list etc). Het gaat hier om storingen in het OV dus zou fijn zijn als dat er dan ook bij vermeld wordt ipv alleen 32.
+Zoals ik het nu bergijp wordt bij het icoontje van storingen niet aangegeven wat dit icoontje inhoud voor mensen die een screenreader gebruiken. Ik heb dit nu ook met een screenreader uitgeprobeerd en die leest daar 32 (en allemaal tab list etc). Het gaat hier om storingen in het OV dus zou fijn zijn als dat er dan ook bij vermeld wordt ipv alleen 32. Ik denk dat hier role="button" toegevoegd moet worden, en role="tab" weggehaald moet worden. 
 
 **Background and foreground colors do not have a sufficient contrast ratio.**
 
-De letters in kleuren met laag contrast zijn moeilijk of misschien zelfs niet te lezen voor veel mensen. Wel heb ik bovenin de website een klein icoontje gevonden waarmee je als je daar op drukt het contrast kan verhogen.
+De letters in kleuren met laag contrast zijn moeilijk of misschien zelfs niet te lezen voor veel mensen. Wel heb ik bovenin de website een klein icoontje gevonden waarmee je als je daar op drukt het contrast kan verhogen. 
 
 
 ### Dit zijn de dingen die goed uit de test zijn gekomen:
