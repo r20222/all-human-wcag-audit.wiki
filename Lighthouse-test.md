@@ -24,15 +24,27 @@ Dit betekent dat er geen onderdelen worden verborgen voor de screenreader.
 
 **[role]s have all required [aria-*] attributes**
 
+de roles hebben allemaal de benodigde atributen.
+
 **Elements with an ARIA [role] that require children to contain a specific [role] have all required children.**
+
+de roles worden juist ingezet bij parents met children.
 
 **[role]s are contained by their required parent element**
 
+de roles staan in de juiste elementen.
+
 **[role] values are valid**
+
+de role waarden zijn geldig.
 
 **[aria-*] attributes have valid values**
 
+de aria atributen hebben waardige values.
+
 **[aria-*] attributes are valid and not misspelled**
+
+Er zijn geen spellingsfouten bij aria atributen.
 
 **Buttons have an accessible name**
 
@@ -64,19 +76,27 @@ De form elementen hebben allemaal een label die erbij hoort. Hier staat bijv. de
 
 **[user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5.**
 
+Dit betekent dat de website wel responsive is.
+
 **button, link, and menuitem elements have accessible names**
 
 De namen van deze elementen zijn toegankelijk voor screenreaders.
 
 **[aria-hidden="true"] elements do not contain focusable descendents**
 
+Hierdoor mist iemand die tab gebruikt of screenreader niks.
+
 **The page contains a heading, skip link, or landmark region**
+
+er word een heading gebruikt, een skip link of een landmark region. landmark is nav of main of header of footer.
 
 **Document has a <title> element**
 
 Doordat het document een title element heeft kan je die naam makkelijk bovenin de browser zien.
 
 **[id] attributes on active, focusable elements are unique**
+
+De id's worden maar 1 keer gebruikt en zijn uniek.
 
 **<html> element has a [lang] attribute**
 
@@ -88,7 +108,11 @@ De waarde van lang klopt dus met een echte taal, bijv. nl.
 
 **Links have a discernible name**
 
+de links hebben een onderscheidende naam.
+
 **Lists contain only <li> elements and script supporting elements (<script> and <template>).**
+
+de lists kloppen.
 
 **List items (``` <li>```) are contained within ``` <ul>``` or ``` <ol>``` parent elements**
 
@@ -96,8 +120,12 @@ Dit is fijn, want dan weet de browser of er bulletpoints moeten komen of dat de 
 
 **No element has a [tabindex] value greater than 0**
 
+hierdoor word het eerste resultaat niet overgeslagen.
+
 **[lang] attributes have a valid value**
 
 Overal waar het lang element is toegevoegd heeft het een waardige waarde.
 
 **Heading elements appear in a sequentially-descending order**
+
+De headings lopen in goede volgorde.
