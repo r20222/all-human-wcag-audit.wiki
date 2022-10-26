@@ -90,7 +90,7 @@ De waarde van lang klopt dus met een echte taal, bijv. nl.
 
 **Lists contain only <li> elements and script supporting elements (<script> and <template>).**
 
-**List items (<li>) are contained within <ul> or <ol> parent elements**
+**List items (```HTML <li>```) are contained within ```HTML <ul>``` or ```HTML <ol>``` parent elements**
 
 Dit is fijn, want dan weet de browser of er bulletpoints moeten komen of dat de list genummerd moet worden.
 
