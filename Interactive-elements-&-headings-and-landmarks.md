@@ -4,6 +4,7 @@ Onder interactive elements vallen bijvoorbeeld linkjes en buttons. Het is belang
 
 Bij 9292.nl kreeg ik geen andere cursur wanneer ik over menu hover, wel als ik over andere klikbare items hover. 
 
+Niet alle linkjes in de vorm van een symbool had een alt attribute. Zou misschien handig kunnen zijn.
 
 ## Headings and landmarks
 
