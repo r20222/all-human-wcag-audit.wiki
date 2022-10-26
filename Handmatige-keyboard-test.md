@@ -8,3 +8,4 @@ Het was heel frustrerend om bovenin bij de zoekbalk naar stations niet gewoon ee
 
 De keyboard focus volgorde vind ik overeen komen met de visuele layout.
 
+De meeste buttons waren voorzien van een aria role. Maar niet allemaal.
